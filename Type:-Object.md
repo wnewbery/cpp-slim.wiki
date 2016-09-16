@@ -2,6 +2,8 @@ The Object class is the base class for all script types. It is mostly of interes
 
 Many of the basic operators (`[]`, `+`, etc.) are implemented as virtual C++ methods on Object, however the default implementations throw `NoSuchMethod`, so it is as if they do not exist to script code.
 
+The `false` and `nil` object instances evaluate to `false` in a Boolean context, all other instances are `true`, include zero and empty strings.
+
 ## Methods
 ### `to_s`
 Returns the value of the C++ `Object::to_string` virtual method. The default implementation calls `inspect`.
