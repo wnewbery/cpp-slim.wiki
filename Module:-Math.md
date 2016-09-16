@@ -1,0 +1,30 @@
+The `Math` type implements most of the ruby `Math` functions.
+
+   * `PI`
+   * `E`
+   * `acos`
+   * `asin`
+   * `atan`
+   * `atan2`
+   * `acosh`
+   * `asinh`
+   * `atanh`
+   * `cos`
+   * `sin`
+   * `tan`
+   * `atan`
+   * `cosh`
+   * `sinh`
+   * `tanh`
+   * `cbrt`
+   * `sqrt`
+   * `exp`
+   * `log`
+   * `log2`
+   * `log10`
+   * `erf`
+   * `erfc`
+   * `gamma`
+   * `hypot`
+   * `ldexp`
+   * `lgamma`
